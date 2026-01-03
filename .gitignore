@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+practice.py
+agent.py
+.DS_Store

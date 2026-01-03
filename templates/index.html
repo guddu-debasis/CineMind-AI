@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Intelligence Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+        <div class="globe globe-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-film"></i>
+                <span>CineMind AI</span>
+            </div>
+            <p class="subtitle">Your intelligent cinematic companion</p>
+        </header>
+
+        <main>
+            <div class="search-container glass-panel">
+                <div class="input-group">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="movieInput" placeholder="Ask about a movie (e.g., 'Who directed Inception?')..." autocomplete="off">
+                    <button id="searchBtn">
+                        <span>Analyze</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="loading-container hidden" id="loadingState">
+                <div class="scanner"></div>
+                <p>Scanning cinematic database...</p>
+            </div>
+
+            <div class="result-container hidden" id="resultContainer">
+                <div class="result-card glass-panel">
+                    <div class="card-header">
+                        <span class="badge">Analysis Result</span>
+                        <div class="actions">
+                            <button class="icon-btn" id="copyBtn" title="Copy"><i class="fa-regular fa-copy"></i></button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div id="formattedOutput"></div>
+                        <div class="raw-output-bg">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by LangChain & Groq</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

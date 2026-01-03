@@ -1,0 +1,7 @@
+flask
+python-dotenv
+langchain-groq
+langchain
+pydantic
+requests
+gunicorn
